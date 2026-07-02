@@ -1,0 +1,22 @@
+{
+  "name": "backend-structure",
+  "version": "1.0.0",
+  "description": "A classic practice project to understand backend folder structure",
+  "keywords": [
+    "backend",
+    "folder",
+    "structure",
+    "practice."
+  ],
+  "license": "ISC",
+  "author": "Ashraf",
+  "type": "module",
+  "main": "start.js",
+  "scripts": {
+    "test": "node start.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
